@@ -42,7 +42,7 @@ public class InventoryController : MonoBehaviour
         Vector3 from = Head.transform.position;
         Vector3 to = Head.transform.TransformDirection(Vector3.forward);
 
-        int layerMask = 1 << 6;
+        int layerMask = (1 << 6) | (1 << 4);
 
         Physics.Raycast(from, to, out forwardHit, InteractDistance, layerMask);
         if (forwardHit.transform)
